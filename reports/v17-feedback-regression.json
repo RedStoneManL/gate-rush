@@ -1,0 +1,376 @@
+{
+  "baselineCommit": "a117d6c5f0695369496d8d2de951e6f5f434f5f6",
+  "node": "v24.22.1",
+  "logicHz": 60,
+  "feedbackQueueBudget": 40,
+  "comparison": "Complete enumerable simulation state compared after every paired simulation step and each choice/route transition, including RNG streams, Huge values, entity HP, resources, score and restored overkill snapshot. WeakMap presentation data is excluded naturally because it is not simulation-owned.",
+  "scope": "Regression with fixed seeds/input and synthetic invested-build/overkill/flood fixtures. CPU timings are one-pass logic plus presentation-queue drain only; no warmup, no render/GPU/audio cost, not a browser FPS benchmark or a balance/multiple-build viability claim.",
+  "results": [
+    {
+      "name": "simple_start_ballistic_choices",
+      "pairedSteps": 14289,
+      "feedbackEvents": 4498,
+      "peakFeedbackQueue": 28,
+      "sources": [
+        "blade",
+        "burn",
+        "drone",
+        "environment",
+        "flame",
+        "rifle",
+        "spark"
+      ],
+      "meanLogicAndDrainCpuMs": 0.02228,
+      "maxLogicAndDrainCpuMs": 5.57024,
+      "state": "won",
+      "stage": 3,
+      "kills": 1273,
+      "coins": 663,
+      "combatSeed": 944460317,
+      "offerSeed": 84013254,
+      "mapSeed": 4046734592,
+      "troops": {
+        "m": 2.76,
+        "e": 2
+      },
+      "procDropped": 0,
+      "overkill": {
+        "damage": {
+          "m": 9.086557534872366,
+          "e": 5
+        },
+        "kills": 312,
+        "spawned": 336
+      },
+      "completedFights": 3,
+      "choiceAndRouteTransitions": 14,
+      "feedbackStats": {
+        "pending": 0,
+        "limit": 40,
+        "accepted": 4498,
+        "merged": 0,
+        "dropped": 0,
+        "replaced": 0
+      }
+    },
+    {
+      "name": "simple_start_thermal_choices",
+      "pairedSteps": 14719,
+      "feedbackEvents": 7193,
+      "peakFeedbackQueue": 19,
+      "sources": [
+        "burn",
+        "environment",
+        "flame",
+        "rail",
+        "rifle",
+        "rocket"
+      ],
+      "meanLogicAndDrainCpuMs": 0.01887,
+      "maxLogicAndDrainCpuMs": 9.64192,
+      "state": "won",
+      "stage": 3,
+      "kills": 1285,
+      "coins": 663,
+      "combatSeed": 1487051520,
+      "offerSeed": 3561765471,
+      "mapSeed": 1659576268,
+      "troops": {
+        "m": 2.76,
+        "e": 2
+      },
+      "procDropped": 0,
+      "overkill": {
+        "damage": {
+          "m": 5.200473203157047,
+          "e": 5
+        },
+        "kills": 312,
+        "spawned": 336
+      },
+      "completedFights": 3,
+      "choiceAndRouteTransitions": 14,
+      "feedbackStats": {
+        "pending": 0,
+        "limit": 40,
+        "accepted": 7193,
+        "merged": 0,
+        "dropped": 0,
+        "replaced": 0
+      }
+    },
+    {
+      "name": "four_weapons_and_triggers",
+      "pairedSteps": 13758,
+      "feedbackEvents": 14694,
+      "peakFeedbackQueue": 36,
+      "sources": [
+        "burn",
+        "environment",
+        "flame",
+        "flashover",
+        "harvest",
+        "pulse",
+        "rail",
+        "rifle",
+        "rocket",
+        "rupture",
+        "spark",
+        "tesla"
+      ],
+      "meanLogicAndDrainCpuMs": 0.03195,
+      "maxLogicAndDrainCpuMs": 8.91974,
+      "state": "won",
+      "stage": 3,
+      "kills": 1266,
+      "coins": 667,
+      "combatSeed": 687588085,
+      "offerSeed": 1725015607,
+      "mapSeed": 4041940374,
+      "troops": {
+        "m": 1.796,
+        "e": 3
+      },
+      "procDropped": 0,
+      "overkill": {
+        "damage": {
+          "m": 3.1871763885632243,
+          "e": 17
+        },
+        "kills": 336,
+        "spawned": 336
+      },
+      "completedFights": 3,
+      "choiceAndRouteTransitions": 14,
+      "feedbackStats": {
+        "pending": 0,
+        "limit": 40,
+        "accepted": 14694,
+        "merged": 445,
+        "dropped": 0,
+        "replaced": 0
+      }
+    },
+    {
+      "name": "four_weapons_and_triggers_1e1000",
+      "pairedSteps": 13758,
+      "feedbackEvents": 14691,
+      "peakFeedbackQueue": 36,
+      "sources": [
+        "burn",
+        "environment",
+        "flame",
+        "flashover",
+        "harvest",
+        "pulse",
+        "rail",
+        "rifle",
+        "rocket",
+        "rupture",
+        "spark",
+        "tesla"
+      ],
+      "meanLogicAndDrainCpuMs": 0.02545,
+      "maxLogicAndDrainCpuMs": 2.70965,
+      "state": "won",
+      "stage": 3,
+      "kills": 1266,
+      "coins": 667,
+      "combatSeed": 687588085,
+      "offerSeed": 1725015607,
+      "mapSeed": 4041940374,
+      "troops": {
+        "m": 2.0551671550532244,
+        "e": 1003
+      },
+      "procDropped": 0,
+      "overkill": {
+        "damage": {
+          "m": 3.664879109811496,
+          "e": 1017
+        },
+        "kills": 336,
+        "spawned": 336
+      },
+      "completedFights": 3,
+      "choiceAndRouteTransitions": 14,
+      "feedbackStats": {
+        "pending": 0,
+        "limit": 40,
+        "accepted": 14691,
+        "merged": 445,
+        "dropped": 0,
+        "replaced": 0
+      }
+    },
+    {
+      "name": "overkill_basic_rifle",
+      "pairedSteps": 540,
+      "feedbackEvents": 86,
+      "peakFeedbackQueue": 1,
+      "sources": [
+        "rifle"
+      ],
+      "meanLogicAndDrainCpuMs": 0.0524,
+      "maxLogicAndDrainCpuMs": 2.16644,
+      "state": "won",
+      "stage": 1,
+      "kills": 1,
+      "coins": 70,
+      "combatSeed": 97,
+      "offerSeed": 2037469601,
+      "mapSeed": 1811369022,
+      "troops": {
+        "m": 2.4,
+        "e": 1
+      },
+      "procDropped": 0,
+      "overkill": {
+        "damage": {
+          "m": 1.0199199999999995,
+          "e": 5
+        },
+        "kills": 8,
+        "spawned": 336
+      },
+      "feedbackStats": {
+        "pending": 0,
+        "limit": 40,
+        "accepted": 86,
+        "merged": 2,
+        "dropped": 0,
+        "replaced": 0
+      }
+    },
+    {
+      "name": "overkill_four_weapons",
+      "pairedSteps": 540,
+      "feedbackEvents": 1207,
+      "peakFeedbackQueue": 40,
+      "sources": [
+        "burn",
+        "flame",
+        "flashover",
+        "harvest",
+        "pulse",
+        "rail",
+        "rifle",
+        "rocket",
+        "rupture",
+        "spark",
+        "tesla"
+      ],
+      "meanLogicAndDrainCpuMs": 0.01992,
+      "maxLogicAndDrainCpuMs": 0.6687,
+      "state": "won",
+      "stage": 1,
+      "kills": 1,
+      "coins": 70,
+      "combatSeed": 97,
+      "offerSeed": 2255437452,
+      "mapSeed": 1811369022,
+      "troops": {
+        "m": 2.4,
+        "e": 1
+      },
+      "procDropped": 0,
+      "overkill": {
+        "damage": {
+          "m": 3.8188398678613984,
+          "e": 12
+        },
+        "kills": 336,
+        "spawned": 336
+      },
+      "feedbackStats": {
+        "pending": 0,
+        "limit": 40,
+        "accepted": 1207,
+        "merged": 13,
+        "dropped": 0,
+        "replaced": 3
+      }
+    },
+    {
+      "name": "overkill_four_weapons_1e1000",
+      "pairedSteps": 540,
+      "feedbackEvents": 1207,
+      "peakFeedbackQueue": 40,
+      "sources": [
+        "burn",
+        "flame",
+        "flashover",
+        "harvest",
+        "pulse",
+        "rail",
+        "rifle",
+        "rocket",
+        "rupture",
+        "spark",
+        "tesla"
+      ],
+      "meanLogicAndDrainCpuMs": 0.0211,
+      "maxLogicAndDrainCpuMs": 0.65142,
+      "state": "won",
+      "stage": 1,
+      "kills": 1,
+      "coins": 70,
+      "combatSeed": 97,
+      "offerSeed": 2255437452,
+      "mapSeed": 1811369022,
+      "troops": {
+        "m": 2.4,
+        "e": 1001
+      },
+      "procDropped": 0,
+      "overkill": {
+        "damage": {
+          "m": 3.8188398678613984,
+          "e": 1012
+        },
+        "kills": 336,
+        "spawned": 336
+      },
+      "feedbackStats": {
+        "pending": 0,
+        "limit": 40,
+        "accepted": 1207,
+        "merged": 13,
+        "dropped": 0,
+        "replaced": 3
+      }
+    },
+    {
+      "name": "saturated_cosmetic_queue",
+      "pairedSteps": 0,
+      "feedbackEvents": 40,
+      "peakFeedbackQueue": 40,
+      "sources": [
+        "rifle"
+      ],
+      "meanLogicAndDrainCpuMs": 0,
+      "maxLogicAndDrainCpuMs": 0,
+      "state": "playing",
+      "stage": 1,
+      "kills": 128,
+      "coins": 82,
+      "combatSeed": 100,
+      "offerSeed": 2654435805,
+      "mapSeed": 2606289427,
+      "troops": {
+        "m": 2.4,
+        "e": 1
+      },
+      "procDropped": 0,
+      "overkill": null,
+      "feedbackStats": {
+        "pending": 0,
+        "limit": 40,
+        "accepted": 40,
+        "merged": 0,
+        "dropped": 88,
+        "replaced": 0
+      }
+    }
+  ]
+}

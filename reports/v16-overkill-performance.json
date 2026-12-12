@@ -1,0 +1,60 @@
+{
+  "scope": "Synthetic complete nine-second overkill phases; logic CPU only, excludes rendering/GPU/browser overhead. One unmeasured warmup and three measured repetitions per configuration. Initial overflow is produced by a fixed synthetic boss defeat, not a natural-build outcome.",
+  "node": "v24.22.1",
+  "seed": 73,
+  "logicHz": 60,
+  "entityBudget": 240,
+  "results": [
+    {
+      "name": "basic_rifle",
+      "stress": false,
+      "repetitions": 3,
+      "steps": 540,
+      "seconds": 9,
+      "peakEntities": 121,
+      "spawned": 336,
+      "spawnDropped": 0,
+      "procDropped": 0,
+      "score": "10.2万",
+      "ratio": "5",
+      "kills": 6,
+      "meanCpuMsPerStep": 0.0271,
+      "p95CpuMsPerStep": 0.0681,
+      "maxCpuMsPerStep": 1.2203
+    },
+    {
+      "name": "four_weapons_and_triggers",
+      "stress": false,
+      "repetitions": 3,
+      "steps": 540,
+      "seconds": 9,
+      "peakEntities": 25,
+      "spawned": 336,
+      "spawnDropped": 0,
+      "procDropped": 0,
+      "score": "853亿",
+      "ratio": "418.2万",
+      "kills": 336,
+      "meanCpuMsPerStep": 0.0182,
+      "p95CpuMsPerStep": 0.0564,
+      "maxCpuMsPerStep": 4.6565
+    },
+    {
+      "name": "four_weapons_and_triggers_1e1000",
+      "stress": true,
+      "repetitions": 3,
+      "steps": 540,
+      "seconds": 9,
+      "peakEntities": 25,
+      "spawned": 336,
+      "spawnDropped": 0,
+      "procDropped": 0,
+      "score": "8.53e1010",
+      "ratio": "418.2万",
+      "kills": 336,
+      "meanCpuMsPerStep": 0.0109,
+      "p95CpuMsPerStep": 0.0314,
+      "maxCpuMsPerStep": 0.5281
+    }
+  ]
+}

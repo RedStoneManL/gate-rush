@@ -1,0 +1,3 @@
+{"low":false,"msPerVisualStep":0.074,"active":48,"sampled":133200}
+{"low":true,"msPerVisualStep":0.022,"active":16,"sampled":140400}
+PASS: fixed VFX pool/admission, reduced shake, finite geometry and identical battle results with all visual modes. CPU timings exclude GPU rasterization.

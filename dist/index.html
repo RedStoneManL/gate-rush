@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101b2b"><meta name="description" content="数字门广告，这次真的能玩。自动射击、扩充小队、躲避轰击，突破首领。">
+  <title>数字突围 V18 · GATE RUSH</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect rx='20' width='80' height='80' fill='%230e2634'/%3E%3Cpath d='M20 60V20H60V180M30 40H50M40 30V50' fill='none' stroke='%2376f6db' stroke-width='8'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="v2.css">
+  <link rel="stylesheet" href="dps.css">
+</head>
+<body>
+<main class="shell">
+  <aside class="intro">
+    <a class="brand" href="./" aria-label="数字突围首页"><span class="brand-icon">↗</span> STUDIO / PLAYGROUND</a>
+    <div class="intro-copy"><span class="eyebrow"><i></i> NO ADS. JUST PLAY.</span><h1>数字<span>突围</span><b>GATE RUSH</b></h1><p>广告里的那场战斗，<br>现在轮到你来打。</p><div class="rule"></div><p class="small-copy">从一支步枪出发。<br>用战利品，换出你的下一步。</p></div>
+    <div class="controls-guide"><span class="eyebrow">HOW TO PLAY</span><div><kbd>←</kbd><kbd>→</kbd><span>移动小队 · 自动射击</span></div><div><span class="mouse-icon">↔</span><span>也可以按住鼠标 / 手指拖动</span></div></div>
+    <p class="action-guide"><kbd>Q</kbd> 解锁散射枪机后切换模式<br><kbd>Shift</kbd> 沿移动方向冲刺<br><kbd>空格</kbd> 暂停与继续</p><div class="edition">18 / LEGION VOLLEY <span>✳</span></div>
+  </aside>
+  <section class="arcade" aria-label="数字突围游戏">
+    <header class="hud"><div class="stat"><small>小队人数</small><strong id="troops">24</strong></div><div class="stat fire"><small>主武器 / 攻击模式</small><strong id="weapon">突击步枪 1</strong><div id="armyInfo" class="army-info">人数火力 ×1</div><div class="weapon-stats"><span id="damageInfo">单人 ×1</span><span id="speedInfo">射速 ×1</span></div></div><div class="hud-actions"><button id="sound" class="icon-button" title="开启音效" aria-label="开启音效" aria-pressed="false">♪<span class="sound-slash"></span></button><button id="pause" class="icon-button" title="暂停（空格）" aria-label="暂停游戏">Ⅱ</button></div></header>
+    <div class="progress"><div id="progressFill"></div><span id="sector">第 01 区</span><span id="phase">突破防线</span></div>
+    <div class="combat-strip"><button id="dpsButton" title="查看实时 DPS 计算">期望秒伤 <b id="dps">144</b> ⓘ</button><span id="shieldInfo">护盾 0</span><span id="rageInfo">连击 0</span></div>
+    <button type="button" id="routeButton" class="route-button">◇ 路线</button><canvas id="game" aria-label="游戏画面。方向键或 A、D 移动，Q 切换武器模式，Shift 冲刺，空格暂停。" tabindex="0"></canvas>
+    <div class="harvest-strip"><span id="hordeKills">0 击破</span><div id="harvestBar"><i id="harvestFill"></i></div><span>收割 <b id="harvestValue">未装备</b></span></div>
+    <div class="boss-ui" id="bossUI" hidden><span><span id="bossName">⚠ 铁壁守卫</span><b id="bossHP"></b></span><div><i id="bossFill"></i></div></div>
+    <section id="overkillUI" class="overkill-ui" aria-label="超杀阶段" hidden>
+      <div class="overkill-heading"><span>SECTOR CLEAR / 胜利已锁定</span><b id="overkillTime">9.0s</b></div>
+      <div class="overkill-main"><div><small>OVERKILL <em id="overkillRank">余威</em></small><strong id="overkillScore">×0</strong></div><button type="button" id="overkillFinish">立即结算 ↗</button></div>
+      <div class="overkill-caption"><span id="overkillPhase">01 / 残甲解体</span><span id="overkillKills">歼灭 0</span></div>
+      <div class="overkill-timer"><i id="overkillTimeFill"></i></div>
+    </section>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="gainFloat"></div>
+    <div class="overlay" id="overlay"><div class="overlay-inner"><span class="overlay-kicker" id="overlayKicker">V18 / 军团齐射</span><h2 id="overlayTitle">每次击破，<br>都是下一步的筹码。</h2><p id="overlayText">一支步枪起手，击杀换来经验与金币。<br>选择强化，经营路线，迎接首领的检验。<br>击破首领后，进入 9 秒 OVERKILL 歼灭阶段。</p><div id="rewardOptions" hidden><button id="rewardTroops" aria-pressed="true"><b>小队增援</b><span>人数 +20%</span></button><button id="rewardPower" aria-pressed="false"><b>重火力</b><span>威力 +2级</span></button><button id="rewardSpeed" aria-pressed="false"><b>极速护航</b><span>急速 +2 · 护盾 +1</span></button></div><button class="primary" id="start">开始突围 <span>↗</span></button><button class="secondary" id="secondary" hidden>重新开始</button><div class="overlay-hint" id="overlayHint">A/D 移动 · 解锁枪机后 Q 切换 · Shift 冲刺 · 空格暂停</div></div></div>
+    <div class="action-controls" aria-label="战斗操作"><button id="dashLeft" type="button" aria-label="向左冲刺">← 冲刺</button><button id="modeButton" type="button" aria-pressed="false">穿透 [Q]</button><button id="dashRight" type="button" aria-label="向右冲刺">冲刺 →</button></div><div class="bottom-hint"><span id="inputHint">← &nbsp; 按住拖动 / 方向键移动 &nbsp; →</span><button id="buildButton" aria-label="打开属性与强化">强化栏</button><button id="settings" aria-label="打开游戏设置">⚙</button></div>
+    <div id="perf" hidden></div>
+  </section>
+  <aside class="sidebar">
+    <section class="world-panel"><span class="eyebrow">EXPEDITION / 远征</span><p id="worldStatus"></p><p id="fieldInfo"></p></section><div class="record"><span class="eyebrow">V18 / YOUR PERSONAL BEST</span><strong id="record">—</strong><p id="recordCaption">下一场，就是新纪录。</p></div>
+    <section class="dps-panel" aria-label="实时 DPS 计算"><span class="eyebrow">LIVE / 实时 DPS 计算</span><strong id="calcDps">144</strong><p class="dps-caption">期望每秒伤害 · 含暴击与回响</p><dl><div><dt>小队人数</dt><dd id="calcTroops">24</dd></div><div><dt>× 单人伤害</dt><dd id="calcDamage">1</dd></div><div><dt>× 基础输出系数</dt><dd>6</dd></div><div><dt>× 急速倍率</dt><dd id="calcSpeed">1</dd></div><div><dt>× 狂热加成</dt><dd id="calcRage">1</dd></div><div><dt>× 连击加成</dt><dd id="calcCombo">1</dd></div><div><dt>× 护盾共振</dt><dd id="calcGuard">1</dd></div><div><dt>× 暴击期望</dt><dd id="calcCrit">1.1</dd></div><div><dt>× 回响期望</dt><dd id="calcEcho">1</dd></div><div><dt>× 收割超载</dt><dd id="calcHarvest">1</dd></div></dl><div class="gate-growth"><span>对数字门秒伤 <b id="calcRecruitRate">+2.5 人/秒</b></span><span>对首领秒伤 <b id="calcRecruitBoost">×1</b></span><small>实际扣耐久 · 暴击可连续击破多层</small></div><p class="dps-formula" id="dpsFormula">24 × 1 × 6 × 1 × 1 × 1 = 144</p><p class="dps-note">主射击基准期望，含收割超载。近身散射、盾卫正面减伤、节点加成、自动武器和环境伤害另计。</p></section>
+<section class="build-panel"><span class="eyebrow">BUILD / 当前属性与强化</span><div id="buildStats" class="build-stats"></div><p id="weaponTrait"></p><div id="perkList" class="perk-list"></div></section>
+    <div class="status-line"><span class="status-dot"></span> 随时出发 <span>∞ 关卡</span></div>
+  </aside>
+</main>
+<dialog id="buildDialog"><div class="dialog-title"><h2>当前属性与强化</h2><button id="buildClose" type="button" class="icon-button" aria-label="关闭强化栏">×</button></div><div id="buildStatsMobile" class="build-stats"></div><div id="perkListMobile" class="perk-list"></div></dialog>
+<dialog id="dpsDialog"><div class="dialog-title"><h2>实时 DPS 计算</h2><button id="dpsClose" type="button" class="icon-button" aria-label="关闭 DPS 明细">×</button></div><div id="dpsEquationMobile" class="dps-mobile"></div><p class="settings-note" id="dpsRules"></p><p class="settings-note">包含随机暴击与周期回响的长期期望秒伤。盾卫正面只承受 30% 伤害，横移可绕过；范围武器与电弧的额外目标伤害另计。</p><button id="dpsReturn" type="button" class="secondary">返回游戏</button></dialog>
+<dialog id="settingsDialog"><div class="dialog-title"><h2>按你的节奏玩</h2><button id="settingsClose" type="button" class="icon-button" aria-label="关闭设置">×</button></div><label>画面效果<select id="quality"><option value="auto">自动</option><option value="high">精致</option><option value="low">省电</option></select></label><label>战斗特效<select id="effectsMode"><option value="vivid">炫彩 · 分层光效与冲击</option><option value="subtle">柔和 · 减少亮光</option></select></label><label>关闭镜头震动<input type="checkbox" id="reduceMotion"></label><label>性能面板<input type="checkbox" id="perfToggle"></label><p class="settings-note">省电模式减少特效和绘制帧率，玩法与伤害保持一致。</p><button type="button" id="stress" class="test-button">大数试玩 · 人数放大 10¹⁰⁰⁰ 倍 ↗</button><p class="settings-note">独立试玩，不计入纪录；敌方同步放大以便测试战斗。</p><p class="settings-note">击败首领即锁定胜利。OVERKILL 可随时结算；歼灭成绩单独记录，不增加金币、经验或下关属性。<br>纪录保存在当前浏览器。切换标签页会自动暂停。</p></dialog>
+<dialog id="routeDialog" class="route-dialog"><div class="dialog-title"><h2 id="routeTitle">远征路线</h2><button id="routeClose" type="button" class="icon-button" aria-label="关闭路线图">×</button></div><p id="routeMoney"></p><p id="routeHint"></p><div id="routeMap" class="route-map"></div><div class="route-choices"><button type="button" id="routeChoice0"></button><button type="button" id="routeChoice1"></button><button type="button" id="routeChoice2"></button></div><button type="button" id="shopRefresh" class="secondary" hidden>刷新货架 · 20 金币（限 1 次）</button><button type="button" id="routeLeave" class="secondary">离开节点，继续规划</button><p id="enemyGuide"></p></dialog>
+<script type="module" src="app.mjs"></script>
+</body></html>
+

@@ -1,0 +1,4513 @@
+[
+  {
+    "seed": 1,
+    "profile": "ballistic",
+    "route": "battle",
+    "state": "cleared",
+    "act": 4,
+    "stage": 19,
+    "time": 0,
+    "reason": "",
+    "levels": 32,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 79.8,
+        "bossSeconds": 13.8,
+        "dps": "1,342",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "63"
+      },
+      {
+        "stage": 2,
+        "seconds": 71.1,
+        "bossSeconds": 5.1,
+        "dps": "7,103",
+        "gold": 171,
+        "xp": 441,
+        "levels": 8,
+        "troops": "173"
+      },
+      {
+        "stage": 3,
+        "seconds": 69.5,
+        "bossSeconds": 3.5,
+        "dps": "2.9万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 10,
+        "troops": "281"
+      },
+      {
+        "stage": 5,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "71.3万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 13,
+        "troops": "1,939"
+      },
+      {
+        "stage": 6,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "225.7万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 15,
+        "troops": "5,039"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1,928.8万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 17,
+        "troops": "7,502"
+      },
+      {
+        "stage": 8,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2.7亿",
+        "gold": 285,
+        "xp": 735,
+        "levels": 19,
+        "troops": "2.1万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "35.7亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 21,
+        "troops": "5.4万"
+      },
+      {
+        "stage": 11,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "698.4亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "10.3万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2.3兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 24,
+        "troops": "36.2万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "18.1兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 26,
+        "troops": "94.6万"
+      },
+      {
+        "stage": 14,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "92.9兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 28,
+        "troops": "209.1万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "506.2兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 29,
+        "troops": "297.6万"
+      },
+      {
+        "stage": 17,
+        "seconds": 68.9,
+        "bossSeconds": 2.9,
+        "dps": "1.13e16",
+        "gold": 330,
+        "xp": 870,
+        "levels": 30,
+        "troops": "1,239.9万"
+      },
+      {
+        "stage": 18,
+        "seconds": 104.6,
+        "bossSeconds": 38.6,
+        "dps": "3.72e16",
+        "gold": 338,
+        "xp": 878,
+        "levels": 32,
+        "troops": "2,819.5万"
+      }
+    ],
+    "services": [
+      {
+        "type": "rest",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.67
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 7,
+    "profile": "ballistic",
+    "route": "battle",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.9889070106508046,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 31,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 73.7,
+        "bossSeconds": 7.7,
+        "dps": "1,984",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "64"
+      },
+      {
+        "stage": 2,
+        "seconds": 69.2,
+        "bossSeconds": 3.2,
+        "dps": "1.4万",
+        "gold": 171,
+        "xp": 441,
+        "levels": 8,
+        "troops": "182"
+      },
+      {
+        "stage": 3,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "10.3万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 10,
+        "troops": "276"
+      },
+      {
+        "stage": 5,
+        "seconds": 67.8,
+        "bossSeconds": 1.8,
+        "dps": "467万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 13,
+        "troops": "1,444"
+      },
+      {
+        "stage": 6,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "2,553.5万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 15,
+        "troops": "3,981"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1.6亿",
+        "gold": 270,
+        "xp": 690,
+        "levels": 17,
+        "troops": "5,815"
+      },
+      {
+        "stage": 8,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "17.7亿",
+        "gold": 285,
+        "xp": 735,
+        "levels": 19,
+        "troops": "1.7万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "224.2亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 21,
+        "troops": "4.2万"
+      },
+      {
+        "stage": 11,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "3,891.3亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "11.9万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "10.5兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 24,
+        "troops": "30.3万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "51兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 26,
+        "troops": "69万"
+      },
+      {
+        "stage": 14,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "126.6兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 28,
+        "troops": "144.2万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "522兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 29,
+        "troops": "203.9万"
+      },
+      {
+        "stage": 17,
+        "seconds": 107.7,
+        "bossSeconds": 41.4,
+        "dps": "2,745.8兆",
+        "gold": 306,
+        "xp": 846,
+        "levels": 30,
+        "troops": "481.9万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.14
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 19,
+    "profile": "ballistic",
+    "route": "battle",
+    "state": "lost",
+    "act": 3,
+    "stage": 17,
+    "time": 158.5,
+    "bossHP": 0.5008501210094796,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 30,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 77,
+        "bossSeconds": 11,
+        "dps": "1,122",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "63"
+      },
+      {
+        "stage": 2,
+        "seconds": 70.4,
+        "bossSeconds": 4.4,
+        "dps": "4,310",
+        "gold": 171,
+        "xp": 441,
+        "levels": 8,
+        "troops": "167"
+      },
+      {
+        "stage": 3,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "2.1万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 10,
+        "troops": "256"
+      },
+      {
+        "stage": 5,
+        "seconds": 67.8,
+        "bossSeconds": 1.8,
+        "dps": "275万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 13,
+        "troops": "1,948"
+      },
+      {
+        "stage": 6,
+        "seconds": 67.8,
+        "bossSeconds": 1.8,
+        "dps": "1,028.1万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 15,
+        "troops": "5,982"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "7,059.8万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 17,
+        "troops": "9,188"
+      },
+      {
+        "stage": 8,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "7.6亿",
+        "gold": 285,
+        "xp": 735,
+        "levels": 19,
+        "troops": "2.7万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "118.8亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 21,
+        "troops": "6.8万"
+      },
+      {
+        "stage": 11,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1,866.6亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "13.3万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "4.1兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 24,
+        "troops": "41万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "28.2兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 26,
+        "troops": "101.7万"
+      },
+      {
+        "stage": 14,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "95.9兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 28,
+        "troops": "218.6万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.7,
+        "bossSeconds": 1.7,
+        "dps": "369.3兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 29,
+        "troops": "323万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.75
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.66
+      },
+      {
+        "type": "rest",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 1,
+    "profile": "ballistic",
+    "route": "shop",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.999852974134379,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 24,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 79.8,
+        "bossSeconds": 13.8,
+        "dps": "1,342",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "63"
+      },
+      {
+        "stage": 3,
+        "seconds": 71.7,
+        "bossSeconds": 5.7,
+        "dps": "1.5万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "140"
+      },
+      {
+        "stage": 5,
+        "seconds": 69.1,
+        "bossSeconds": 3.1,
+        "dps": "47.9万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 11,
+        "troops": "1,472"
+      },
+      {
+        "stage": 6,
+        "seconds": 69.2,
+        "bossSeconds": 3.2,
+        "dps": "172.1万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 13,
+        "troops": "4,347"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1,441.8万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 16,
+        "troops": "6,590"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "5.4亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 18,
+        "troops": "3.3万"
+      },
+      {
+        "stage": 12,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "444.2亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 20,
+        "troops": "25.4万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.9,
+        "bossSeconds": 1.9,
+        "dps": "3,566.4亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 22,
+        "troops": "63.1万"
+      },
+      {
+        "stage": 15,
+        "seconds": 78.9,
+        "bossSeconds": 12.9,
+        "dps": "9.8兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 24,
+        "troops": "167.6万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 2,
+        "spent": 180,
+        "stacks": 5,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "shop",
+        "stage": 8,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.14
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.42
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 7,
+    "profile": "ballistic",
+    "route": "shop",
+    "state": "lost",
+    "act": 3,
+    "stage": 17,
+    "time": 156.8,
+    "bossHP": 0.0358679107420485,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 25,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 73.7,
+        "bossSeconds": 7.7,
+        "dps": "1,984",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "64"
+      },
+      {
+        "stage": 3,
+        "seconds": 69.5,
+        "bossSeconds": 3.5,
+        "dps": "3.8万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "144"
+      },
+      {
+        "stage": 5,
+        "seconds": 67.8,
+        "bossSeconds": 1.8,
+        "dps": "343.2万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 11,
+        "troops": "1,217"
+      },
+      {
+        "stage": 6,
+        "seconds": 67.8,
+        "bossSeconds": 1.8,
+        "dps": "1,275.1万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 13,
+        "troops": "3,714"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "8,819.5万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 16,
+        "troops": "5,467"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "84.6亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 18,
+        "troops": "3.2万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "7,167.1亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 20,
+        "troops": "29.8万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "7.7兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 22,
+        "troops": "65.4万"
+      },
+      {
+        "stage": 15,
+        "seconds": 68,
+        "bossSeconds": 2,
+        "dps": "214.1兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 24,
+        "troops": "165.2万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 2,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.42
+      },
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.98
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 19,
+    "profile": "ballistic",
+    "route": "shop",
+    "state": "cleared",
+    "act": 4,
+    "stage": 19,
+    "time": 0,
+    "reason": "",
+    "levels": 26,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 77,
+        "bossSeconds": 11,
+        "dps": "1,122",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "63"
+      },
+      {
+        "stage": 3,
+        "seconds": 67.8,
+        "bossSeconds": 1.8,
+        "dps": "25.5万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "3,167"
+      },
+      {
+        "stage": 6,
+        "seconds": 67.8,
+        "bossSeconds": 1.8,
+        "dps": "2,299.3万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "9.6万"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "10.5亿",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "74.8万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "5,193亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "836.3万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "209.8兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "2.2亿"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1.13e16",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "25.4亿"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1e19",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "504亿"
+      },
+      {
+        "stage": 17,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1.66e21",
+        "gold": 330,
+        "xp": 870,
+        "levels": 24,
+        "troops": "1.1兆"
+      },
+      {
+        "stage": 18,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "4.9e22",
+        "gold": 338,
+        "xp": 878,
+        "levels": 26,
+        "troops": "13.4兆"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 2,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": -50,
+        "stacks": 3,
+        "dpsFactor": 10.69
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 12.77
+      },
+      {
+        "type": "rest",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 1,
+    "profile": "ballistic",
+    "route": "event",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.9993249561259611,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 23,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 79.8,
+        "bossSeconds": 13.8,
+        "dps": "1,342",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "63"
+      },
+      {
+        "stage": 3,
+        "seconds": 70.7,
+        "bossSeconds": 4.7,
+        "dps": "3.6万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "140"
+      },
+      {
+        "stage": 6,
+        "seconds": 69.2,
+        "bossSeconds": 3.2,
+        "dps": "304.1万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "2,844"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1,488.9万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "4,610"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "4.3亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "2.7万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1,854.1亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "26.5万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.9,
+        "bossSeconds": 1.9,
+        "dps": "8,527.3亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "63.1万"
+      },
+      {
+        "stage": 15,
+        "seconds": 81.5,
+        "bossSeconds": 15.5,
+        "dps": "17兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "167.6万"
+      }
+    ],
+    "services": [
+      {
+        "type": "event",
+        "stage": 2,
+        "spent": 0,
+        "stacks": 1,
+        "dpsFactor": 3.78
+      },
+      {
+        "type": "event",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "shop",
+        "stage": 8,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "event",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 11.48
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "event",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 14.6
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 7,
+    "profile": "ballistic",
+    "route": "event",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.9714085977343447,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 23,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 73.7,
+        "bossSeconds": 7.7,
+        "dps": "1,984",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "64"
+      },
+      {
+        "stage": 3,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "10万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "144"
+      },
+      {
+        "stage": 6,
+        "seconds": 67.8,
+        "bossSeconds": 1.8,
+        "dps": "4,109.6万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "2,661"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2.2亿",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "4,099"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "320.6亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "2.9万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "6.1兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "27.1万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "56.4兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "63.8万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1,642.3兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "161.4万"
+      }
+    ],
+    "services": [
+      {
+        "type": "event",
+        "stage": 2,
+        "spent": 0,
+        "stacks": 2,
+        "dpsFactor": 6.2
+      },
+      {
+        "type": "event",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 10.85
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "event",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.44
+      },
+      {
+        "type": "event",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 19,
+    "profile": "ballistic",
+    "route": "event",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.712249380430159,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 24,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 77,
+        "bossSeconds": 11,
+        "dps": "1,122",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "63"
+      },
+      {
+        "stage": 3,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "3.1万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "181"
+      },
+      {
+        "stage": 6,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "366.6万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "2,836"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2,754.4万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "4,600"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "88.9亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "4.1万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2.7兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "44万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "22.7兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "108.8万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1,474.2兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "285.1万"
+      }
+    ],
+    "services": [
+      {
+        "type": "event",
+        "stage": 2,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.3
+      },
+      {
+        "type": "event",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": -50,
+        "stacks": 3,
+        "dpsFactor": 10.69
+      },
+      {
+        "type": "event",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 12.77
+      },
+      {
+        "type": "event",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 6.43
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 1,
+    "profile": "thermal",
+    "route": "battle",
+    "state": "lost",
+    "act": 3,
+    "stage": 17,
+    "time": 158.5,
+    "bossHP": 0.9823289882781284,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 29,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 79.8,
+        "bossSeconds": 13.8,
+        "dps": "1,342",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "63"
+      },
+      {
+        "stage": 2,
+        "seconds": 71.5,
+        "bossSeconds": 5.5,
+        "dps": "5,558",
+        "gold": 171,
+        "xp": 441,
+        "levels": 8,
+        "troops": "174"
+      },
+      {
+        "stage": 3,
+        "seconds": 69.5,
+        "bossSeconds": 3.5,
+        "dps": "2.2万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 10,
+        "troops": "282"
+      },
+      {
+        "stage": 5,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "52.1万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 13,
+        "troops": "1,857"
+      },
+      {
+        "stage": 6,
+        "seconds": 69.1,
+        "bossSeconds": 3.1,
+        "dps": "165.3万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 15,
+        "troops": "4,839"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "734.5万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 17,
+        "troops": "7,238"
+      },
+      {
+        "stage": 8,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "6,081.2万",
+        "gold": 285,
+        "xp": 735,
+        "levels": 19,
+        "troops": "1.9万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "4.8亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 21,
+        "troops": "4.6万"
+      },
+      {
+        "stage": 11,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "78.5亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "9万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "1,238.8亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 24,
+        "troops": "28.2万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "6,312.3亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 26,
+        "troops": "69.2万"
+      },
+      {
+        "stage": 14,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "3.1兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 28,
+        "troops": "148.1万"
+      },
+      {
+        "stage": 15,
+        "seconds": 70.7,
+        "bossSeconds": 4.7,
+        "dps": "16.9兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 29,
+        "troops": "217.3万"
+      }
+    ],
+    "services": [
+      {
+        "type": "rest",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.72
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 7,
+    "profile": "thermal",
+    "route": "battle",
+    "state": "lost",
+    "act": 3,
+    "stage": 17,
+    "time": 158.5,
+    "bossHP": 0.8654935616899808,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 30,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 76.4,
+        "bossSeconds": 10.4,
+        "dps": "1,201",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "65"
+      },
+      {
+        "stage": 2,
+        "seconds": 69.7,
+        "bossSeconds": 3.7,
+        "dps": "3,496",
+        "gold": 171,
+        "xp": 441,
+        "levels": 8,
+        "troops": "174"
+      },
+      {
+        "stage": 3,
+        "seconds": 69.3,
+        "bossSeconds": 3.3,
+        "dps": "2.1万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 10,
+        "troops": "265"
+      },
+      {
+        "stage": 5,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "80.6万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 13,
+        "troops": "1,353"
+      },
+      {
+        "stage": 6,
+        "seconds": 68.7,
+        "bossSeconds": 2.7,
+        "dps": "332.1万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 15,
+        "troops": "3,703"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1,718.3万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 17,
+        "troops": "5,453"
+      },
+      {
+        "stage": 8,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "1.6亿",
+        "gold": 285,
+        "xp": 735,
+        "levels": 19,
+        "troops": "1.5万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "20亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 21,
+        "troops": "3.8万"
+      },
+      {
+        "stage": 11,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "262亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "10.9万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "3,640.8亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 24,
+        "troops": "27.4万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1.8兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 26,
+        "troops": "61万"
+      },
+      {
+        "stage": 14,
+        "seconds": 68.3,
+        "bossSeconds": 2.2,
+        "dps": "4.9兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 28,
+        "troops": "123.7万"
+      },
+      {
+        "stage": 15,
+        "seconds": 72,
+        "bossSeconds": 5.9,
+        "dps": "15.8兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 29,
+        "troops": "177.2万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.14
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 19,
+    "profile": "thermal",
+    "route": "battle",
+    "state": "lost",
+    "act": 3,
+    "stage": 17,
+    "time": 158.5,
+    "bossHP": 0.559473377369273,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 30,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 75.9,
+        "bossSeconds": 9.9,
+        "dps": "1,219",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "66"
+      },
+      {
+        "stage": 2,
+        "seconds": 71.5,
+        "bossSeconds": 5.5,
+        "dps": "3,747",
+        "gold": 171,
+        "xp": 441,
+        "levels": 8,
+        "troops": "182"
+      },
+      {
+        "stage": 3,
+        "seconds": 70.9,
+        "bossSeconds": 4.9,
+        "dps": "1.5万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 10,
+        "troops": "276"
+      },
+      {
+        "stage": 5,
+        "seconds": 68.9,
+        "bossSeconds": 2.9,
+        "dps": "51.9万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 13,
+        "troops": "1,896"
+      },
+      {
+        "stage": 6,
+        "seconds": 70.1,
+        "bossSeconds": 4.1,
+        "dps": "195万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 15,
+        "troops": "5,684"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2,404.5万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 17,
+        "troops": "8,789"
+      },
+      {
+        "stage": 8,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "3.2亿",
+        "gold": 285,
+        "xp": 735,
+        "levels": 19,
+        "troops": "2.7万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "35亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 21,
+        "troops": "7万"
+      },
+      {
+        "stage": 11,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "674.4亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "13.6万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1.2兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 24,
+        "troops": "42.2万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "6.7兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 26,
+        "troops": "103.1万"
+      },
+      {
+        "stage": 14,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "17.3兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 28,
+        "troops": "222.9万"
+      },
+      {
+        "stage": 15,
+        "seconds": 68.1,
+        "bossSeconds": 2,
+        "dps": "65.4兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 29,
+        "troops": "328.8万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.42
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 3.3
+      },
+      {
+        "type": "rest",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 1,
+    "profile": "thermal",
+    "route": "shop",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.9999077774828546,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 24,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 79.8,
+        "bossSeconds": 13.8,
+        "dps": "1,342",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "63"
+      },
+      {
+        "stage": 3,
+        "seconds": 71.9,
+        "bossSeconds": 5.9,
+        "dps": "1.3万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "140"
+      },
+      {
+        "stage": 5,
+        "seconds": 69.1,
+        "bossSeconds": 3.1,
+        "dps": "43.2万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 11,
+        "troops": "1,464"
+      },
+      {
+        "stage": 6,
+        "seconds": 69.2,
+        "bossSeconds": 3.2,
+        "dps": "167.4万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 13,
+        "troops": "4,289"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "848.2万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 16,
+        "troops": "6,514"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "3.5亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 18,
+        "troops": "3.3万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "421亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 20,
+        "troops": "27.7万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2,375.8亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 22,
+        "troops": "70.4万"
+      },
+      {
+        "stage": 15,
+        "seconds": 76.5,
+        "bossSeconds": 10.5,
+        "dps": "3.4兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 24,
+        "troops": "138.1万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 2,
+        "spent": 180,
+        "stacks": 5,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "shop",
+        "stage": 8,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.14
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.53
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.49
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 7,
+    "profile": "thermal",
+    "route": "shop",
+    "state": "lost",
+    "act": 3,
+    "stage": 17,
+    "time": 158.5,
+    "bossHP": 0.9238629556071165,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 24,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 76.4,
+        "bossSeconds": 10.4,
+        "dps": "1,201",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "65"
+      },
+      {
+        "stage": 3,
+        "seconds": 70.4,
+        "bossSeconds": 4.4,
+        "dps": "1.5万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "145"
+      },
+      {
+        "stage": 5,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "89.6万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 11,
+        "troops": "1,148"
+      },
+      {
+        "stage": 6,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "340万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 13,
+        "troops": "3,467"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2,314.8万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 16,
+        "troops": "5,146"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "16亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 18,
+        "troops": "3万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1,352.2亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 20,
+        "troops": "28.2万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "7,622.7亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 22,
+        "troops": "60.6万"
+      },
+      {
+        "stage": 15,
+        "seconds": 70.7,
+        "bossSeconds": 4.7,
+        "dps": "23.6兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 24,
+        "troops": "154.3万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 2,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.56
+      },
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.42
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.91
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 19,
+    "profile": "thermal",
+    "route": "shop",
+    "state": "cleared",
+    "act": 4,
+    "stage": 19,
+    "time": 0,
+    "reason": "",
+    "levels": 26,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 75.9,
+        "bossSeconds": 9.9,
+        "dps": "1,219",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "66"
+      },
+      {
+        "stage": 3,
+        "seconds": 68.9,
+        "bossSeconds": 2.9,
+        "dps": "21.2万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "3,189"
+      },
+      {
+        "stage": 6,
+        "seconds": 68.9,
+        "bossSeconds": 2.9,
+        "dps": "1,104.5万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "9.7万"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "4.7亿",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "75.1万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1,118.5亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "1,132.1万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "58.6兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "3亿"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2,697兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "33亿"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "8.78e17",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "458.9亿"
+      },
+      {
+        "stage": 17,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1.25e20",
+        "gold": 330,
+        "xp": 870,
+        "levels": 24,
+        "troops": "1兆"
+      },
+      {
+        "stage": 18,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "3.78e21",
+        "gold": 338,
+        "xp": 878,
+        "levels": 26,
+        "troops": "11.8兆"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 2,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.7
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": -50,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "rest",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 1,
+    "profile": "thermal",
+    "route": "event",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.9692286533022946,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 23,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 79.8,
+        "bossSeconds": 13.8,
+        "dps": "1,342",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "63"
+      },
+      {
+        "stage": 3,
+        "seconds": 69.4,
+        "bossSeconds": 3.4,
+        "dps": "3.7万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "181"
+      },
+      {
+        "stage": 6,
+        "seconds": 69,
+        "bossSeconds": 3,
+        "dps": "275.6万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "3,028"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1,498.1万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "4,853"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "4.5亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "3.2万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "838亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "28.7万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "6,686.1亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "76.6万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "16.4兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "198.8万"
+      }
+    ],
+    "services": [
+      {
+        "type": "event",
+        "stage": 2,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.3
+      },
+      {
+        "type": "event",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 3.79
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "shop",
+        "stage": 8,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "event",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "event",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 7,
+    "profile": "thermal",
+    "route": "event",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.9947322200798138,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 23,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 76.4,
+        "bossSeconds": 10.4,
+        "dps": "1,201",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "65"
+      },
+      {
+        "stage": 3,
+        "seconds": 69.2,
+        "bossSeconds": 3.2,
+        "dps": "3.1万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "186"
+      },
+      {
+        "stage": 6,
+        "seconds": 69,
+        "bossSeconds": 3,
+        "dps": "233.6万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "2,442"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1,119万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "3,814"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "9.7亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "2.5万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1,560.4亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "23.4万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1.1兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "53.3万"
+      },
+      {
+        "stage": 15,
+        "seconds": 69.3,
+        "bossSeconds": 3.3,
+        "dps": "19.2兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "103万"
+      }
+    ],
+    "services": [
+      {
+        "type": "event",
+        "stage": 2,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.29
+      },
+      {
+        "type": "event",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "event",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "event",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 19,
+    "profile": "thermal",
+    "route": "event",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.9321203670385659,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 23,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 75.9,
+        "bossSeconds": 9.9,
+        "dps": "1,219",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "66"
+      },
+      {
+        "stage": 3,
+        "seconds": 69.2,
+        "bossSeconds": 3.2,
+        "dps": "2.7万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "187"
+      },
+      {
+        "stage": 6,
+        "seconds": 70.2,
+        "bossSeconds": 4.2,
+        "dps": "187.2万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "2,881"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "1,318.1万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "4,659"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "12亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "3.5万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "3,875.8亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "34.2万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "2.2兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "82.7万"
+      },
+      {
+        "stage": 15,
+        "seconds": 68.5,
+        "bossSeconds": 2.4,
+        "dps": "140.1兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "307.6万"
+      }
+    ],
+    "services": [
+      {
+        "type": "event",
+        "stage": 2,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.27
+      },
+      {
+        "type": "event",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.31
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "event",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 6.46
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": -50,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "event",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 1,
+    "profile": "electric",
+    "route": "battle",
+    "state": "cleared",
+    "act": 4,
+    "stage": 19,
+    "time": 0,
+    "reason": "",
+    "levels": 32,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 79.5,
+        "bossSeconds": 13.5,
+        "dps": "1,168",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "64"
+      },
+      {
+        "stage": 2,
+        "seconds": 70.8,
+        "bossSeconds": 4.8,
+        "dps": "3,645",
+        "gold": 171,
+        "xp": 441,
+        "levels": 8,
+        "troops": "174"
+      },
+      {
+        "stage": 3,
+        "seconds": 70.2,
+        "bossSeconds": 4.2,
+        "dps": "1.4万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 10,
+        "troops": "265"
+      },
+      {
+        "stage": 5,
+        "seconds": 69.1,
+        "bossSeconds": 3.1,
+        "dps": "28.9万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 13,
+        "troops": "1,596"
+      },
+      {
+        "stage": 6,
+        "seconds": 69,
+        "bossSeconds": 2.9,
+        "dps": "114.4万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 15,
+        "troops": "4,071"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "542.9万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 17,
+        "troops": "5,931"
+      },
+      {
+        "stage": 8,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "5,055.8万",
+        "gold": 285,
+        "xp": 735,
+        "levels": 19,
+        "troops": "1.6万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "6.1亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 21,
+        "troops": "4万"
+      },
+      {
+        "stage": 11,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "124.5亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "7.5万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "3,960.4亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 24,
+        "troops": "26.7万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "3.2兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 26,
+        "troops": "70.6万"
+      },
+      {
+        "stage": 14,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "11.9兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 28,
+        "troops": "156.2万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "64.7兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 29,
+        "troops": "219.5万"
+      },
+      {
+        "stage": 17,
+        "seconds": 69.1,
+        "bossSeconds": 3.1,
+        "dps": "1,001.2兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 30,
+        "troops": "717.7万"
+      },
+      {
+        "stage": 18,
+        "seconds": 125.7,
+        "bossSeconds": 59.7,
+        "dps": "5,260.9兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 32,
+        "troops": "1,520.8万"
+      }
+    ],
+    "services": [
+      {
+        "type": "rest",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.74
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 7,
+    "profile": "electric",
+    "route": "battle",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.9935974353591001,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 31,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 75.4,
+        "bossSeconds": 9.4,
+        "dps": "2,054",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "65"
+      },
+      {
+        "stage": 2,
+        "seconds": 69.5,
+        "bossSeconds": 3.5,
+        "dps": "1.1万",
+        "gold": 171,
+        "xp": 441,
+        "levels": 8,
+        "troops": "183"
+      },
+      {
+        "stage": 3,
+        "seconds": 69,
+        "bossSeconds": 2.9,
+        "dps": "7.4万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 10,
+        "troops": "277"
+      },
+      {
+        "stage": 5,
+        "seconds": 67.8,
+        "bossSeconds": 1.8,
+        "dps": "201.4万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 13,
+        "troops": "1,423"
+      },
+      {
+        "stage": 6,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "883万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 15,
+        "troops": "3,873"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "4,340.7万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 17,
+        "troops": "5,674"
+      },
+      {
+        "stage": 8,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "5亿",
+        "gold": 285,
+        "xp": 735,
+        "levels": 19,
+        "troops": "1.7万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "59.4亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 21,
+        "troops": "4.4万"
+      },
+      {
+        "stage": 11,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "893.6亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "12.5万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2.4兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 24,
+        "troops": "32.7万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "10.5兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 26,
+        "troops": "75.9万"
+      },
+      {
+        "stage": 14,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "30.3兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 28,
+        "troops": "158万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.9,
+        "bossSeconds": 1.9,
+        "dps": "146.8兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 29,
+        "troops": "221.8万"
+      },
+      {
+        "stage": 17,
+        "seconds": 120.9,
+        "bossSeconds": 54.9,
+        "dps": "1,453.2兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 30,
+        "troops": "627.5万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.14
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 19,
+    "profile": "electric",
+    "route": "battle",
+    "state": "cleared",
+    "act": 4,
+    "stage": 19,
+    "time": 0,
+    "reason": "",
+    "levels": 32,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 77.8,
+        "bossSeconds": 11.8,
+        "dps": "1,266",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "67"
+      },
+      {
+        "stage": 2,
+        "seconds": 72.9,
+        "bossSeconds": 6.9,
+        "dps": "3,925",
+        "gold": 171,
+        "xp": 441,
+        "levels": 8,
+        "troops": "181"
+      },
+      {
+        "stage": 3,
+        "seconds": 71.1,
+        "bossSeconds": 5.1,
+        "dps": "2.1万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 10,
+        "troops": "275"
+      },
+      {
+        "stage": 5,
+        "seconds": 69,
+        "bossSeconds": 2.9,
+        "dps": "126.9万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 13,
+        "troops": "2,006"
+      },
+      {
+        "stage": 6,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "469.8万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 15,
+        "troops": "6,098"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "3,728.2万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 17,
+        "troops": "9,344"
+      },
+      {
+        "stage": 8,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "12.8亿",
+        "gold": 285,
+        "xp": 735,
+        "levels": 19,
+        "troops": "7.5万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "454.6亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 21,
+        "troops": "42.7万"
+      },
+      {
+        "stage": 11,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "3.1兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "254.9万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "116.5兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 24,
+        "troops": "1,108.1万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1,703.6兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 26,
+        "troops": "4,674.3万"
+      },
+      {
+        "stage": 14,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "8,229.4兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 28,
+        "troops": "1.9亿"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1.68e17",
+        "gold": 330,
+        "xp": 870,
+        "levels": 29,
+        "troops": "7.5亿"
+      },
+      {
+        "stage": 17,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "6.56e18",
+        "gold": 330,
+        "xp": 870,
+        "levels": 30,
+        "troops": "59.2亿"
+      },
+      {
+        "stage": 18,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "4.92e19",
+        "gold": 338,
+        "xp": 878,
+        "levels": 32,
+        "troops": "237亿"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.74
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.85
+      },
+      {
+        "type": "rest",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 1,
+    "profile": "electric",
+    "route": "shop",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.9945266514679664,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 24,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 79.5,
+        "bossSeconds": 13.5,
+        "dps": "1,168",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "64"
+      },
+      {
+        "stage": 3,
+        "seconds": 71.7,
+        "bossSeconds": 5.7,
+        "dps": "7,823",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "144"
+      },
+      {
+        "stage": 5,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "21.1万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 11,
+        "troops": "1,253"
+      },
+      {
+        "stage": 6,
+        "seconds": 69.2,
+        "bossSeconds": 3.2,
+        "dps": "94.8万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 13,
+        "troops": "3,638"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "497.4万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 16,
+        "troops": "5,368"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2.4亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 18,
+        "troops": "2.8万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "344.7亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 20,
+        "troops": "28.3万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2,650.9亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 22,
+        "troops": "79.4万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "6.9兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 24,
+        "troops": "205.1万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 2,
+        "spent": 180,
+        "stacks": 5,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "shop",
+        "stage": 8,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.14
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.57
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 7,
+    "profile": "electric",
+    "route": "shop",
+    "state": "lost",
+    "act": 3,
+    "stage": 17,
+    "time": 158.5,
+    "bossHP": 0.9903364491908431,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 24,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 75.4,
+        "bossSeconds": 9.4,
+        "dps": "2,054",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "65"
+      },
+      {
+        "stage": 3,
+        "seconds": 69.3,
+        "bossSeconds": 3.3,
+        "dps": "3.8万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "145"
+      },
+      {
+        "stage": 5,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "192.6万",
+        "gold": 240,
+        "xp": 600,
+        "levels": 11,
+        "troops": "1,208"
+      },
+      {
+        "stage": 6,
+        "seconds": 68.9,
+        "bossSeconds": 2.9,
+        "dps": "703万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 13,
+        "troops": "3,621"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "4,554.6万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 16,
+        "troops": "5,347"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "33.6亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 18,
+        "troops": "3.1万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.7,
+        "bossSeconds": 1.7,
+        "dps": "2,686.1亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 20,
+        "troops": "28.8万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.7,
+        "bossSeconds": 1.7,
+        "dps": "1.5兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 22,
+        "troops": "62.5万"
+      },
+      {
+        "stage": 15,
+        "seconds": 78.5,
+        "bossSeconds": 12.5,
+        "dps": "22.4兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 24,
+        "troops": "118万"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 2,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.42
+      },
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": -50,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "shop",
+        "stage": 16,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.98
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 19,
+    "profile": "electric",
+    "route": "shop",
+    "state": "cleared",
+    "act": 4,
+    "stage": 19,
+    "time": 0,
+    "reason": "",
+    "levels": 26,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 77.8,
+        "bossSeconds": 11.8,
+        "dps": "1,266",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "67"
+      },
+      {
+        "stage": 3,
+        "seconds": 69,
+        "bossSeconds": 3,
+        "dps": "22万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "3,196"
+      },
+      {
+        "stage": 6,
+        "seconds": 69,
+        "bossSeconds": 3,
+        "dps": "1,983.8万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "9.7万"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "9.6亿",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "74.4万"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "3,135.6亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "1,122.5万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "160.6兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "4.7亿"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1.97e16",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "151.8亿"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1.68e19",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "6,104.8亿"
+      },
+      {
+        "stage": 17,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "7.77e21",
+        "gold": 330,
+        "xp": 870,
+        "levels": 24,
+        "troops": "39.3兆"
+      },
+      {
+        "stage": 18,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "6.59e23",
+        "gold": 338,
+        "xp": 878,
+        "levels": 26,
+        "troops": "1,339.5兆"
+      }
+    ],
+    "services": [
+      {
+        "type": "shop",
+        "stage": 2,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.47
+      },
+      {
+        "type": "shop",
+        "stage": 4,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "shop",
+        "stage": 10,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "rest",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 1,
+    "profile": "electric",
+    "route": "event",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 156.9,
+    "bossHP": 0.6009983535010015,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 24,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 79.5,
+        "bossSeconds": 13.5,
+        "dps": "1,168",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "64"
+      },
+      {
+        "stage": 3,
+        "seconds": 69.1,
+        "bossSeconds": 3.1,
+        "dps": "2.7万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "185"
+      },
+      {
+        "stage": 6,
+        "seconds": 69,
+        "bossSeconds": 3,
+        "dps": "229.5万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "2,854"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1,292.6万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "4,349"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "3.7亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "2.6万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "906.6亿",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "23万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "6,180.8亿",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "59.8万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "17.6兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "113.6万"
+      }
+    ],
+    "services": [
+      {
+        "type": "event",
+        "stage": 2,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "event",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.31
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "shop",
+        "stage": 8,
+        "spent": 210,
+        "stacks": 6,
+        "dpsFactor": 1.48
+      },
+      {
+        "type": "event",
+        "stage": 10,
+        "spent": -50,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": -50,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "event",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 7,
+    "profile": "electric",
+    "route": "event",
+    "state": "lost",
+    "act": 3,
+    "stage": 18,
+    "time": 158.5,
+    "bossHP": 0.9948890736317764,
+    "reason": "首领突破时限耗尽（90 秒）",
+    "levels": 23,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 75.4,
+        "bossSeconds": 9.4,
+        "dps": "2,054",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "65"
+      },
+      {
+        "stage": 3,
+        "seconds": 69,
+        "bossSeconds": 2.9,
+        "dps": "10.3万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "145"
+      },
+      {
+        "stage": 6,
+        "seconds": 68.2,
+        "bossSeconds": 2.2,
+        "dps": "731.5万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "2,336"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "5,296.9万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "3,676"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "58.2亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "2.6万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.5,
+        "bossSeconds": 1.5,
+        "dps": "1兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "24.4万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.6,
+        "bossSeconds": 1.6,
+        "dps": "7.6兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "56.5万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.8,
+        "bossSeconds": 1.8,
+        "dps": "188.9兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "144.9万"
+      }
+    ],
+    "services": [
+      {
+        "type": "event",
+        "stage": 2,
+        "spent": 0,
+        "stacks": 2,
+        "dpsFactor": 6.19
+      },
+      {
+        "type": "event",
+        "stage": 4,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "event",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.65
+      },
+      {
+        "type": "event",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  },
+  {
+    "seed": 19,
+    "profile": "electric",
+    "route": "event",
+    "state": "cleared",
+    "act": 4,
+    "stage": 19,
+    "time": 0,
+    "reason": "",
+    "levels": 24,
+    "fights": [
+      {
+        "stage": 1,
+        "seconds": 77.8,
+        "bossSeconds": 11.8,
+        "dps": "1,266",
+        "gold": 152,
+        "xp": 392,
+        "levels": 5,
+        "troops": "67"
+      },
+      {
+        "stage": 3,
+        "seconds": 70.6,
+        "bossSeconds": 4.6,
+        "dps": "2.9万",
+        "gold": 210,
+        "xp": 510,
+        "levels": 8,
+        "troops": "190"
+      },
+      {
+        "stage": 6,
+        "seconds": 70.1,
+        "bossSeconds": 4.1,
+        "dps": "293.9万",
+        "gold": 263,
+        "xp": 653,
+        "levels": 11,
+        "troops": "2,569"
+      },
+      {
+        "stage": 7,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2,055.3万",
+        "gold": 270,
+        "xp": 690,
+        "levels": 14,
+        "troops": "3,979"
+      },
+      {
+        "stage": 9,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "28.7亿",
+        "gold": 300,
+        "xp": 780,
+        "levels": 16,
+        "troops": "3.5万"
+      },
+      {
+        "stage": 12,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "1.6兆",
+        "gold": 338,
+        "xp": 878,
+        "levels": 19,
+        "troops": "85.7万"
+      },
+      {
+        "stage": 13,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "31兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 21,
+        "troops": "635万"
+      },
+      {
+        "stage": 15,
+        "seconds": 67.4,
+        "bossSeconds": 1.4,
+        "dps": "2,497.3兆",
+        "gold": 330,
+        "xp": 870,
+        "levels": 23,
+        "troops": "4,049.1万"
+      },
+      {
+        "stage": 18,
+        "seconds": 127.3,
+        "bossSeconds": 61.3,
+        "dps": "2.03e17",
+        "gold": 338,
+        "xp": 878,
+        "levels": 24,
+        "troops": "7.2亿"
+      }
+    ],
+    "services": [
+      {
+        "type": "event",
+        "stage": 2,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.31
+      },
+      {
+        "type": "event",
+        "stage": 4,
+        "spent": -50,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "rest",
+        "stage": 5,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.37
+      },
+      {
+        "type": "event",
+        "stage": 8,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "event",
+        "stage": 10,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 11,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      },
+      {
+        "type": "event",
+        "stage": 14,
+        "spent": 0,
+        "stacks": 3,
+        "dpsFactor": 3.8
+      },
+      {
+        "type": "event",
+        "stage": 16,
+        "spent": 0,
+        "stacks": 1,
+        "dpsFactor": 5.32
+      },
+      {
+        "type": "rest",
+        "stage": 17,
+        "spent": 0,
+        "stacks": 0,
+        "dpsFactor": 2.38
+      }
+    ],
+    "procDropped": 0
+  }
+]

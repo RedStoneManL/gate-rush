@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+dist/__*-qa.*
+dist/__qa*
+.sites-runtime/
+.sites-checkout/
+.openai/
+recovery/

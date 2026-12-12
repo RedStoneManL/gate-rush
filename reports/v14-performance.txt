@@ -1,0 +1,2 @@
+{"normal":{"msPerLogicStep":0.586,"peakProcWork":11,"actors":240,"procDropped":0},"10^1000":{"msPerLogicStep":0.496,"peakProcWork":11,"actors":240,"procDropped":0}}
+PASS: horde density, fixed curves, AoE growth, burn-death chain, harvest, contact grace, elite perks, uncapped gate rewards, gate isolation, 240 actors + four weapons + large-number stress.

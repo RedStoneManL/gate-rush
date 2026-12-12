@@ -1,0 +1,13 @@
+{
+  "name": "gate-rush",
+  "version": "18.0.0",
+  "private": true,
+  "description": "GateRush 数字突围：数字门、自动射击与肉鸽构筑网页游戏",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node make-offline.mjs",
+    "test": "node tests/run-all.mjs && node tests/app-smoke.mjs --offline",
+    "serve": "python3 -m http.server 8080 --directory dist"
+  }
+}

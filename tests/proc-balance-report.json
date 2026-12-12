@@ -1,0 +1,118 @@
+{
+  "single": {
+    "baseline": {
+      "dps": 219,
+      "first5s": 222,
+      "maxWork": 2,
+      "dropped": 0,
+      "relative": 1
+    },
+    "force": {
+      "dps": 1056,
+      "first5s": 1072,
+      "maxWork": 2,
+      "dropped": 0,
+      "relative": 4.82
+    },
+    "glass": {
+      "dps": 1648,
+      "first5s": 1672,
+      "maxWork": 2,
+      "dropped": 0,
+      "relative": 7.53
+    },
+    "critical": {
+      "dps": 978,
+      "first5s": 997,
+      "maxWork": 2,
+      "dropped": 0,
+      "relative": 4.47
+    },
+    "crit_proc": {
+      "dps": 1433,
+      "first5s": 1270,
+      "maxWork": 8,
+      "dropped": 0,
+      "relative": 6.54
+    },
+    "thermal": {
+      "dps": 810,
+      "first5s": 772,
+      "maxWork": 5,
+      "dropped": 0,
+      "relative": 3.7
+    },
+    "storm": {
+      "dps": 871,
+      "first5s": 866,
+      "maxWork": 8,
+      "dropped": 0,
+      "relative": 3.98
+    },
+    "hybrid": {
+      "dps": 1019,
+      "first5s": 916,
+      "maxWork": 4,
+      "dropped": 0,
+      "relative": 4.65
+    }
+  },
+  "fourTargets": {
+    "baseline": {
+      "dps": 219,
+      "first5s": 222,
+      "maxWork": 2,
+      "dropped": 0,
+      "relative": 1
+    },
+    "force": {
+      "dps": 1056,
+      "first5s": 1072,
+      "maxWork": 2,
+      "dropped": 0,
+      "relative": 4.82
+    },
+    "glass": {
+      "dps": 1648,
+      "first5s": 1672,
+      "maxWork": 2,
+      "dropped": 0,
+      "relative": 7.53
+    },
+    "critical": {
+      "dps": 978,
+      "first5s": 997,
+      "maxWork": 2,
+      "dropped": 0,
+      "relative": 4.47
+    },
+    "crit_proc": {
+      "dps": 3103,
+      "first5s": 2730,
+      "maxWork": 8,
+      "dropped": 0,
+      "relative": 14.17
+    },
+    "thermal": {
+      "dps": 1785,
+      "first5s": 1599,
+      "maxWork": 5,
+      "dropped": 0,
+      "relative": 8.15
+    },
+    "storm": {
+      "dps": 2063,
+      "first5s": 2039,
+      "maxWork": 8,
+      "dropped": 0,
+      "relative": 9.42
+    },
+    "hybrid": {
+      "dps": 1842,
+      "first5s": 1632,
+      "maxWork": 4,
+      "dropped": 0,
+      "relative": 8.41
+    }
+  }
+}

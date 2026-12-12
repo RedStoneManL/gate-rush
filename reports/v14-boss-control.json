@@ -1,0 +1,34 @@
+[
+  {
+    "name": "bare",
+    "state": "lost",
+    "seconds": 90,
+    "hpLeft": 0.5550892604975519,
+    "dps": "221",
+    "dropped": 0
+  },
+  {
+    "name": "damage",
+    "state": "won",
+    "seconds": 87.4,
+    "hpLeft": 0,
+    "dps": "490",
+    "dropped": 0
+  },
+  {
+    "name": "electric",
+    "state": "won",
+    "seconds": 65,
+    "hpLeft": 0,
+    "dps": "171",
+    "dropped": 0
+  },
+  {
+    "name": "thermal",
+    "state": "won",
+    "seconds": 75.9,
+    "hpLeft": 0,
+    "dps": "217",
+    "dropped": 0
+  }
+]
